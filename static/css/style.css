@@ -132,15 +132,29 @@
 @media print {
   body {
     background: white !important;
-    color: black !important;
+    color: #1e293b !important;
   }
+  header,
+  #heroBanner,
+  #inputSection,
+  #loadingState,
   .no-print {
     display: none !important;
   }
+  main {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
   .glass-card {
-    border: 1px solid #ddd !important;
+    border: 1px solid #e2e8f0 !important;
     box-shadow: none !important;
     background: white !important;
     break-inside: avoid;
+    margin-bottom: 1.25rem !important;
+    border-radius: 0.75rem !important;
+  }
+  .score-circle {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 }

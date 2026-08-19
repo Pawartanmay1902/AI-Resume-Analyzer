@@ -40,7 +40,7 @@
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 min-h-full flex flex-col font-sans transition-colors duration-200">
 
   <!-- Navigation Bar -->
-  <header class="sticky top-0 z-40 glass-card border-b border-slate-200/80 dark:border-slate-800/80">
+  <header class="sticky top-0 z-40 glass-card border-b border-slate-200/80 dark:border-slate-800/80 no-print">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <div class="flex items-center space-x-3">
         <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-purple-600 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
@@ -91,17 +91,17 @@
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
     
     <!-- Hero Banner -->
-    <div class="text-center space-y-3 pt-2 pb-4">
+    <div id="heroBanner" class="text-center space-y-3 pt-2 pb-4 no-print">
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">
         Optimize Your Resume for <span class="gradient-text">ATS & Top Recruiters</span>
       </h1>
       <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
-        Powered by Google Gemini AI & Intelligent NLP. Get instantaneous ATS compatibility scoring, STAR-method bullet rewrites, skill gap analysis, and tailored interview preparation.
+        Get instantaneous ATS compatibility scoring, STAR-method bullet rewrites, skill gap analysis, and tailored interview preparation.
       </p>
     </div>
 
     <!-- Input Section: Resume & Job Description Upload -->
-    <section class="glass-card rounded-2xl p-6 sm:p-8 space-y-6">
+    <section id="inputSection" class="glass-card rounded-2xl p-6 sm:p-8 space-y-6 no-print">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         
         <!-- Left: Resume Upload / Paste -->
@@ -185,7 +185,7 @@
     </section>
 
     <!-- Loading State Skeleton -->
-    <section id="loadingState" class="hidden glass-card rounded-2xl p-12 text-center space-y-4">
+    <section id="loadingState" class="hidden glass-card rounded-2xl p-12 text-center space-y-4 no-print">
       <div class="w-16 h-16 mx-auto rounded-full bg-gradient-to-tr from-indigo-600 to-pink-500 flex items-center justify-center animate-pulse-glow shadow-xl shadow-indigo-500/30">
         <i data-lucide="bot" class="w-8 h-8 text-white animate-spin"></i>
       </div>
@@ -286,7 +286,7 @@
       </div>
 
       <!-- Navigation Tabs Bar -->
-      <div class="border-b border-slate-200 dark:border-slate-800 flex overflow-x-auto no-scrollbar space-x-6 text-sm font-medium text-slate-500 dark:text-slate-400">
+      <div class="border-b border-slate-200 dark:border-slate-800 flex overflow-x-auto no-scrollbar space-x-6 text-sm font-medium text-slate-500 dark:text-slate-400 no-print">
         <button onclick="switchTab('overview')" id="tabBtn-overview" class="nav-tab active pb-3 flex items-center space-x-2 whitespace-nowrap">
           <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
           <span>Executive Overview</span>
